@@ -1,48 +1,104 @@
-<!-- [![MasterHead](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.shutterstock.com%2Fimage-illustration%2Fbanner-about-programming-coding-course-260nw-1887006397.jpg&tbnid=Pzx8Xltjds5vzM&vet=12ahUKEwic8pqsuoD_AhUAA7cAHRevDfkQMygsegUIARDxAg..i&imgrefurl=https%3A%2F%2Fwww.shutterstock.com%2Fimage-illustration%2Fbanner-about-programming-coding-course-neural-1887006397&docid=y9ynj1AOvhaDSM&w=462&h=280&q=banner%20gif%20images%20coding&ved=2ahUKEwic8pqsuoD_AhUAA7cAHRevDfkQMygsegUIARDxAg)](https://github.com/VatsalaGupta) -->
+<p align="center">
+  <img src="assets/header.svg" alt="Vatsala Gupta: System Software Engineering Intern at Intel, OpenBMC firmware, M.Tech AI at IIT Patna" width="100%"/>
+</p>
 
 <h1 align="center">Hi 👋, I'm Vatsala Gupta</h1>
-<h2 align="center">I'm passionate about Problem Solving and MERN Stack Development from India </h2>
-<h3 align="center">I am a passionate software engineer with expertise in problem-solving and algorithmic thinking. I love to explore various technologies and frameworks to develop efficient and scalable solutions. With a strong foundation in data structures and algorithms, I strive to write robust and optimized code. I am constantly expanding my skills and staying up-to-date with the latest advancements in the field of software development.
-</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vatsalagupta&label=Profile%20views&color=0e75b6&style=flat" alt="vatsalagupta" /> </p>
-
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vatsalagupta" alt="vatsalagupta" /></a> </p> -->
-
-- 🌱 I’m currently learning **Data Structures and Algorithms**
-
-- 📫 How to reach me: **vatsala00000gupta@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/vatsala-gupta-85b595226/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" /></a>
-  <a href="https://www.facebook.com/vatsala.gupta.123276" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>
-  <a href="https://www.instagram.com/_vatsalagupta.13/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" /></a>
-  <a href="https://www.hackerrank.com/vatsalagupta13" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="30" width="40" /></a>
-  <a href="https://leetcode.com/vatsala00000gupta/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" /></a>
-  <a href="https://auth.geeksforgeeks.org/user/vatsalagupta13/practice" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/typing.svg" alt="Firmware Engineer at Intel (OpenBMC) · PLDM, libpldm, Redfish, D-Bus · C, C++, Python, Embedded Linux · Building RAG systems on the side"/>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/></a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
+<h3 align="center">I work close to the hardware: server firmware by day, AI side projects by night 🌙</h3>
+
+<p align="center">
+  I'm an M.Tech (Artificial Intelligence) student at <b>IIT Patna</b> and a <b>System Software Engineering Graduate Intern at Intel</b>,
+  working on <a href="https://github.com/openbmc">OpenBMC</a>, the open-source Linux firmware that manages servers.
+  I like the parts of software where the spec matters: protocol encoding, memory safety and testing before the hardware even exists.
 </p>
 
-<p align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=vatsalagupta&show_icons=true&locale=en&layout=compact" alt="vatsalagupta" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=VatsalaGupta&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+  <a href="https://gerrit.openbmc.org/q/owner:vatsala.gupta@intel.com"><img src="https://img.shields.io/badge/OpenBMC-upstream%20patches-7c3aed?style=flat&logo=linux&logoColor=white" alt="OpenBMC patches"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-2027%20full--time%20roles-22c55e?style=flat" alt="open to 2027 roles"/>
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vatsalagupta&show_icons=true&locale=en" alt="vatsalagupta" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vatsalagupta" alt="vatsalagupta" /></p>
+### 🔭 What I'm doing right now
 
+- 🔧 **Intel · OpenBMC:** system dump collection with a new Redfish REST API route, 4 PLDM commands and libpldm encode/decode APIs (8 upstream patches through community review)
+- 🐞 Fixed an ARM enum padding bug that corrupted payloads, plus an invalid memory access
+- 🧪 Wrote 22 integration test groups and a mock environment so we could test end to end before hardware arrived (0 errors under Valgrind and ASan/UBSan)
+- 🎓 M.Tech in AI at IIT Patna (2025–2027), Placement Coordinator at CCDC IITP
+- 📫 Reach me at **vatsala00000gupta@gmail.com**
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Animated terminal: whoami, cat ~/skills, cat ~/impact and echo $MOTTO" width="90%"/>
+</p>
+
+### 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧩 OpenBMC contributions</h4>
+      Upstream patches for PLDM commands, libpldm APIs and system dump collection over Redfish.<br/><br/>
+      <code>C</code> <code>C++</code> <code>PLDM</code> <code>Redfish</code> <code>D-Bus</code><br/><br/>
+      <a href="https://gerrit.openbmc.org/q/owner:vatsala.gupta@intel.com">View on Gerrit →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📄 FinDocQA: Multimodal RAG</h4>
+      Answers questions over 30 financial PDFs (text, tables and charts) with document and page citations. A number-check step blocks answers whose figures aren't in the source. <b>94% accuracy</b> on a 70-query eval set.<br/><br/>
+      <code>Python</code> <code>LightRAG</code> <code>RAG-Anything</code> <code>MinerU</code> <code>OpenAI API</code> <code>Streamlit</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🩺 Multi-Disease Risk Prediction</h4>
+      Streamlit app that predicts risk for diabetes, heart disease, breast cancer and tuberculosis. Breast cancer model at <b>98.2% accuracy / 0.998 ROC-AUC</b>; TB detector (MobileNetV2) at <b>97%</b> on 4,200 chest X-rays.<br/><br/>
+      <code>scikit-learn</code> <code>TensorFlow</code> <code>XGBoost</code> <code>LightGBM</code> <code>SMOTE</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>💬 ChatApp</h4>
+      Real-time, two-way chat built with Socket.IO and a React frontend, with chats stored in MongoDB.<br/><br/>
+      <code>React</code> <code>Node.js</code> <code>Socket.IO</code> <code>MongoDB</code><br/><br/>
+      <a href="https://github.com/VatsalaGupta/Chat-App">View repo →</a>
+    </td>
+  </tr>
+</table>
+
+### 🏆 Achievements
+
+- 🥈 **Rank 2** at Punjab Technical University and **Rank 7** at IIT Patna on GeeksforGeeks (coding score 3306)
+- 🔥 **802+ day** GeeksforGeeks Problem of the Day streak · **32+ LeetCode badges**, including the 500 Days Badge
+- 👩‍🏫 Mentored **4K+ students** in DSA and Java at Apna College and resolved **600+ doubts**
+
+<h3 align="left">🤝 Connect with me</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/vatsala-gupta13/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/></a>
+  <a href="https://leetcode.com/u/vatsala00000gupta/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40"/></a>
+  <a href="https://www.geeksforgeeks.org/user/vatsalagupta13/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks" height="30" width="40"/></a>
+  <a href="mailto:vatsala00000gupta@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" height="24"/></a>
+</p>
+
+<h3 align="left">🛠️ Languages and Tools</h3>
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="Bash" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="40" height="40"/>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for stopping by! Open to full-time roles from 2027" width="100%"/>
+</p>
